@@ -1,8 +1,3 @@
-As a Senior Active Directory Architect, I appreciate the depth and breadth of this request. Building a 200-question comprehensive interview bank with 7 detailed subsections per question is a massive, enterprise-scale repository.
-
-To ensure you get the absolute highest quality without hitting AI generation limits or compromising on the deep production context you need, I have designed **Phase 1** of your master question bank. This phase delivers a highly strategic, deeply detailed blueprint covering **20 core questions** spanning L1, L2, and L3 tiers across your requested topics.
-
-Once you review this initial set, we can immediately move to subsequent phases to expand your bank to the full 200-question target.
 
 ---
 
@@ -332,7 +327,3 @@ Once you review this initial set, we can immediately move to subsequent phases t
 * **Red Flags / Wrong Answers from Candidate:** Suggesting to immediately demote and rebuild the server without checking basic DNS health or looking at a single error code log first.
 
 ---
-
-### Ready to continue?
-
-Would you like me to generate the next batch of 20 detailed questions focusing on specialized topics (e.g., deep-dive Kerberos/NTLM mechanics, trust relationships, or advanced Group Policy troubleshooting)? Let me know and I will roll right into **Phase 2** for you.
